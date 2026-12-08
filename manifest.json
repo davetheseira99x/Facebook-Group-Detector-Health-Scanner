@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FB Stealth Cluster Scanner",
+  "version": "3.0",
+  "permissions": ["bookmarks", "tabs"],
+  "host_permissions": ["https://*.facebook.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.facebook.com/groups/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
